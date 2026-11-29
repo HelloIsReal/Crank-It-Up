@@ -1,3 +1,12 @@
 - Create main menu
 - Create song select
 - Create settings (judgement text position. Keybinds. Music volume.)
+
+
+Idea for menu
+
+Volume slider pops out, and it goes from 0 to 100.
+Then the game name pops out from top, play button from bottom.
+The volume slider stays on the left, maybe another slider on the right?
+Robotic voice that plays when slider pops out that says the name of the game.
+Maybe some falling little particles in the background
