@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://d1h2cxl5vfow5"
+path="res://.godot/imported/Divide et impera!.ogg-4d2bbc4e70f8595353318e9271c10b04.oggvorbisstr"
+
+[deps]
+
+source_file="res://songs/Divide et impera!.ogg"
+dest_files=["res://.godot/imported/Divide et impera!.ogg-4d2bbc4e70f8595353318e9271c10b04.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=166.0
+beat_count=0
+bar_beats=4
