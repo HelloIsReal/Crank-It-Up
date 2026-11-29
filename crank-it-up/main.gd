@@ -1,23 +1,24 @@
 extends Node2D
 
 var notes = [
-	[2, 8,],
-	[3, 8],
-	[4, 9],
-	[5, 10]
+	[4,4.5],
+	[4,4.5],
+	[8,8.5],
+	[8,8.5]
 ]
 var cameraTween = [
-	[1],#type of tween
-	[4]# the beat it will happen
+	[1,2],#type of tween
+	[1,1],#length of tween
+	[1.75,3.25]#the second it will happen
 ]
-
 var score := 0
-
 var lastJudgement="none"
 
 func _ready():
-	Globals.gameplayScrollSpeed=Globals.scrollSpeed
-	Globals.cameraTween.emit(1,5)
+	Globals.gameplayScrollSpeed=Globals.scrollSpeed	
+	for i in cameraTween[0].size():
+		Globals.cameraTween.emit(cameraTween[0][i],cameraTween[1][i],cameraTween[2][i])
+		
 	#await get_tree().create_timer(2).timeout
 	#scrollSpeed=2
 
