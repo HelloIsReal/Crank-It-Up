@@ -1,10 +1,10 @@
 extends Node2D
 
 var notes = [
-	[4,4.5],
-	[4,4.5],
-	[8,8.5],
-	[8,8.5]
+	[4,4.5,				      14           ,19,		24, 26],
+	[4,4.5,			12,					  		  22,		28,		30],
+	[		8,8.5,				15,      18,	20,				29,		31],
+	[		8,8.5,				  16, 17]
 ]
 var cameraTween = [
 	[1,2],#type of tween
@@ -19,7 +19,10 @@ func _ready():
 	for i in cameraTween[0].size():
 		Globals.cameraTween.emit(cameraTween[0][i],cameraTween[1][i],cameraTween[2][i])
 		
+	#await get_tree().create_timer(3).timeout
+	#$Conductor.stream_paused = true
 	#await get_tree().create_timer(2).timeout
+	#$Conductor.stream_paused = false
 	#scrollSpeed=2
 
 func _process(delta):
@@ -87,8 +90,8 @@ func _handle_lane_press(lane: int):
 	
 	var note = lane_notes[0]
 	
-	if abs($Conductor.beat - note) < 0.4:
-		if abs($Conductor.beat - note) < 0.1:
+	if abs($Conductor.beat - note) < 0.2:
+		if abs($Conductor.beat - note) < 0.05:
 			score+=2
 			lastJudgement="perfect"
 			#draw_string(ThemeDB.fallback_font, Vector2(60,70), "Perfect!")
