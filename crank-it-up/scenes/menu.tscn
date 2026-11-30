@@ -27,3 +27,30 @@ theme_override_font_sizes/normal_font_size = 40
 text = "Volume"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="gameText" type="RichTextLabel" parent="." unique_id=50270065]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = 500.0
+offset_top = -289.0
+offset_right = 875.0
+offset_bottom = -15.0
+grow_horizontal = 2
+theme_override_font_sizes/normal_font_size = 100
+theme_override_font_sizes/bold_font_size = 50
+text = "CRANK IT UP"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="playButton" type="Button" parent="." unique_id=1156452737]
+offset_left = 590.0
+offset_top = 779.0
+offset_right = 791.0
+offset_bottom = 856.0
+theme_override_font_sizes/font_size = 50
+text = "Play!"
+autowrap_mode = 3
+
+[connection signal="value_changed" from="volume" to="." method="_on_volume_value_changed"]
