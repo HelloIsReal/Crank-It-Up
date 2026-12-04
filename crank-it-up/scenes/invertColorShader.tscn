@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://br6ab0jmlaikj"]
+
+[ext_resource type="Shader" uid="uid://dvih4n4nt8hjt" path="res://scenes/invertColorShader.gdshader" id="1_gvit0"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gvit0"]
+shader = ExtResource("1_gvit0")
+
+[node name="invertColorShader" type="ColorRect" unique_id=2146900870]
+material = SubResource("ShaderMaterial_gvit0")
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2

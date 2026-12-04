@@ -28,4 +28,8 @@ func camTween(type,length,startTime):
 			
 			await get_tree().process_frame # waits before running else the entire spin happens instantly
 		camera.rotation = currentCameraRotation
+	if(type==3):
+		$"../invertColorShader".visible = true
+	if(type==4):
+		$"../invertColorShader".visible = false
 			

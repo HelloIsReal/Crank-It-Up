@@ -2,6 +2,8 @@
 
 [ext_resource type="Script" uid="uid://dynvik6txua3q" path="res://scenes/audioSpectrum.gd" id="1_x7aic"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_tbgi4"]
+
 [node name="spectrum" type="PanelContainer" unique_id=2093873408]
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,4 +14,5 @@ offset_right = -539.0
 offset_bottom = -299.0
 grow_horizontal = 2
 grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxEmpty_tbgi4")
 script = ExtResource("1_x7aic")

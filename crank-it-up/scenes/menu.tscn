@@ -9,6 +9,15 @@
 [node name="menu" type="Node2D" unique_id=1235199017]
 script = ExtResource("1_yqeox")
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1592707592]
+show_behind_parent = true
+offset_left = -1518.0
+offset_top = -967.0
+offset_right = 2978.0
+offset_bottom = 1944.0
+mouse_filter = 2
+color = Color(0.2231029, 0.2231029, 0.22310287, 1)
+
 [node name="spectrum" parent="." unique_id=2093873408 instance=ExtResource("5_4ytvr")]
 offset_left = -4.0
 offset_top = -10.0

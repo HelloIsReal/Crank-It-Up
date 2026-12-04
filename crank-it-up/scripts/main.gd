@@ -13,18 +13,19 @@ var notes = [
 	[4.0, 8.5, 9.7, 18.7, 20.0, 24.0, 24.7, 28.0, 29.5, 36.0, 42.0, 44.0, 47.0, 50.7, 52.0, 56.7, 63.0, 65.0, 68.0, 70.0, 70.7, 72.0, 73.5, 75.0, 82.0, 84.0, 89.0, 91.5, 93.0, 99.0, 101.5, 103.0, 104.5, 105.2, 106.5, 108.0, 108.7, 109.7, 110.7, 112.0, 116.0, 121.0, 125.7, 132.0, 133.7, 136.5, 137.7, 139.2, 141.0, 142.5, 144.0, 144.2, 144.7, 145.2, 145.7, 146.2, 146.5, 150.5, 152.0, 157.0, 161.0, 163.0, 164.5, 165.0, 168.0, 169.5, 171.0, 173.5, 176.0, 177.5, 178.0, 180.0, 181.0, 182.5, 184.0, 186.0, 187.5, 188.0, 189.0, 191.0, 192.0, 192.5, 193.0, 193.5, 195.0, 202.0, 205.5, 209.5, 212.0, 216.0, 219.5, 223.0, 225.0, 229.5, 236.0, 236.7, 244.0, 246.7, 248.0, 256.0, 259.5, 261.0, 263.0, 263.7, 266.0, 268.0, 269.0, 275.0, 276.0, 276.5, 281.0, 284.0, 284.5, 286.0, 287.0, 290.0, 291.5, 293.0, 294.0, 295.2, 296.0, 296.5, 299.5, 300.7, 301.5, 304.0, 306.0, 309.0, 312.0, 314.5, 320.0, 322.0, 323.5, 325.0, 326.0, 327.0, 328.0, 329.0, 342.7, 346.0, 348.0, 348.7, 350.0, 352.0, 353.5, 355.0, 359.0, 359.5, 360.0, 360.5, 363.5, 365.0, 369.2, 370.0, 371.5, 372.5, 374.2, 374.7, 376.7]
 ]
 var cameraTween = [
-	[1,2],#type of tween
-	[1,1],#length of tween
-	[2,3.5]#the second it will happen
+	[1,2,3,4],#type of tween
+	[1,1,0,0],#length of tween
+	[2,3.5,15.7,16.1]#the second it will happen
 ]
 var score := 0
 var lastJudgement="none"
 
 func _ready():
 	Globals.gameplayScrollSpeed=Globals.scrollSpeed	
+	#$spectrum.scale.y = -1
 	for i in cameraTween[0].size():
 		Globals.cameraTween.emit(cameraTween[0][i],cameraTween[1][i],cameraTween[2][i])
-		
+	
 	#await get_tree().create_timer(3).timeout
 	#$Conductor.stream_paused = true
 	#await get_tree().create_timer(2).timeout
@@ -97,7 +98,7 @@ func _handle_lane_press(lane: int):
 	var note = lane_notes[0]
 	
 	if abs($Conductor.beat - note) < 0.2:
-		if abs($Conductor.beat - note) < 0.05:
+		if abs($Conductor.beat - note) < 0.08:
 			score+=2
 			lastJudgement="perfect"
 			#draw_string(ThemeDB.fallback_font, Vector2(60,70), "Perfect!")
