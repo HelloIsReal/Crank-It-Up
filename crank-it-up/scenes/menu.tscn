@@ -9,6 +9,13 @@
 [node name="menu" type="Node2D" unique_id=1235199017]
 script = ExtResource("1_yqeox")
 
+[node name="spectrum" parent="." unique_id=2093873408 instance=ExtResource("5_4ytvr")]
+offset_left = -4.0
+offset_top = -10.0
+offset_right = 1287.0
+offset_bottom = 738.0
+mouse_filter = 2
+
 [node name="volume" type="VSlider" parent="." unique_id=733137255]
 texture_filter = 2
 offset_left = 65.0
@@ -40,9 +47,9 @@ vertical_alignment = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = 500.0
+offset_left = 450.0
 offset_top = -289.0
-offset_right = 875.0
+offset_right = 825.0
 offset_bottom = -15.0
 grow_horizontal = 2
 theme_override_font_sizes/normal_font_size = 100
@@ -53,9 +60,9 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="playButton" type="Button" parent="." unique_id=1156452737]
-offset_left = 590.0
+offset_left = 540.0
 offset_top = 779.0
-offset_right = 791.0
+offset_right = 741.0
 offset_bottom = 856.0
 theme_override_font_sizes/font_size = 50
 text = "Play!"
@@ -64,9 +71,3 @@ autowrap_mode = 3
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=461111345]
 stream = ExtResource("3_con2f")
 autoplay = true
-
-[node name="Control" parent="." unique_id=2093873408 instance=ExtResource("5_4ytvr")]
-offset_left = 2.0
-offset_top = 413.0
-offset_right = 1281.0
-offset_bottom = 738.0

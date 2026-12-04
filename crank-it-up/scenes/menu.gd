@@ -20,8 +20,8 @@ func _ready(): # probably not efficient but it works :sob:
 	
 	#await tween.finished
 	tween = get_tree().create_tween().set_parallel(true)
-	tween.tween_property($gameText, "position", Vector2(500,40), 1.5).set_trans(Tween.TRANS_CUBIC)
-	tween.tween_property($playButton, "position", Vector2(590,480), 1.5).set_trans(Tween.TRANS_CUBIC)
+	tween.tween_property($gameText, "position", Vector2(450,40), 1.5).set_trans(Tween.TRANS_CUBIC)
+	tween.tween_property($playButton, "position", Vector2(540,480), 1.5).set_trans(Tween.TRANS_CUBIC)
 	await get_tree().create_timer(1).timeout
 	$crankItUp.play()
 	await tween.finished
