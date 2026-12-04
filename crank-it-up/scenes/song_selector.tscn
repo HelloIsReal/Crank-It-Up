@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bla2p8ifqf45o"]
+
+[ext_resource type="Script" uid="uid://ctob2h8i8jmnr" path="res://song_selector.gd" id="1_egcrt"]
+[ext_resource type="AudioStream" uid="uid://d1h2cxl5vfow5" path="res://songs/Divide et impera!.ogg" id="2_s3nlr"]
+[ext_resource type="AudioStream" uid="uid://dxqhh5vq76j15" path="res://songs/The Shortest Mashcore Ever.mp3" id="3_u4e3i"]
+
+[node name="songSelector" type="Control" unique_id=1951340866]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_egcrt")
+songs = Array[AudioStream]([ExtResource("2_s3nlr"), ExtResource("3_u4e3i")])
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1118639392]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1889851981]
+layout_mode = 2

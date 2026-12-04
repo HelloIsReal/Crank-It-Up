@@ -5,7 +5,8 @@ var judgementTextPosition= Vector2(350,90)
 var scrollSpeed = 25
 var gameplayScrollSpeed=scrollSpeed
 
-var chosenSong="dei"
+var chosenSongName="divide et impera"
+var chosenSongFile: AudioStream
 
 
 

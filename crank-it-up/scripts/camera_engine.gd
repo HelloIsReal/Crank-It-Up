@@ -6,8 +6,6 @@ func _ready():
 	Globals.cameraTween.connect(camTween)
 	camera.position = Vector2(640,360)
 
-
-
 #func _process(delta):
 	#pass
 func camTween(type,length,startTime):

@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dxqhh5vq76j15"
+path="res://.godot/imported/The Shortest Mashcore Ever.mp3-fa8f167ba2e4d31072202c9d6f5c3936.mp3str"
+
+[deps]
+
+source_file="res://songs/The Shortest Mashcore Ever.mp3"
+dest_files=["res://.godot/imported/The Shortest Mashcore Ever.mp3-fa8f167ba2e4d31072202c9d6f5c3936.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=249.0
+beat_count=0
+bar_beats=4
