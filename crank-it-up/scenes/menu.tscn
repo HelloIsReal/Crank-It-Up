@@ -4,6 +4,7 @@
 [ext_resource type="Script" uid="uid://dysnoraoc2heh" path="res://scenes/volume.gd" id="2_mhnvy"]
 [ext_resource type="AudioStream" uid="uid://dbtc4lcn4g3rx" path="res://CrankItUpRobot.wav" id="2_vjb58"]
 [ext_resource type="AudioStream" uid="uid://dqjynknlob67u" path="res://menuMusic.wav" id="3_con2f"]
+[ext_resource type="PackedScene" uid="uid://be4kaaolm1som" path="res://scenes/audioSpectrum.tscn" id="5_4ytvr"]
 
 [node name="menu" type="Node2D" unique_id=1235199017]
 script = ExtResource("1_yqeox")
@@ -63,3 +64,9 @@ autowrap_mode = 3
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=461111345]
 stream = ExtResource("3_con2f")
 autoplay = true
+
+[node name="Control" parent="." unique_id=2093873408 instance=ExtResource("5_4ytvr")]
+offset_left = 2.0
+offset_top = 413.0
+offset_right = 1281.0
+offset_bottom = 738.0
