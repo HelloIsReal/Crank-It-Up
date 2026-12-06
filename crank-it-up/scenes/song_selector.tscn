@@ -3,6 +3,9 @@
 [ext_resource type="Script" uid="uid://ctob2h8i8jmnr" path="res://song_selector.gd" id="1_egcrt"]
 [ext_resource type="AudioStream" uid="uid://d1h2cxl5vfow5" path="res://songs/Divide et impera!.ogg" id="2_s3nlr"]
 [ext_resource type="AudioStream" uid="uid://dxqhh5vq76j15" path="res://songs/The Shortest Mashcore Ever.mp3" id="3_u4e3i"]
+[ext_resource type="Texture2D" uid="uid://csqbtvidc6cym" path="res://Divide_et_impera!.png" id="4_u4e3i"]
+[ext_resource type="Texture2D" uid="uid://di10yswm0pl7p" path="res://The_Shortest_Mashcore_Ever.jpg" id="5_cbnkd"]
+[ext_resource type="PackedScene" uid="uid://be4kaaolm1som" path="res://scenes/audioSpectrum.tscn" id="6_rov8a"]
 
 [node name="songSelector" type="Control" unique_id=1951340866]
 layout_mode = 3
@@ -12,8 +15,97 @@ songs = Array[AudioStream]([ExtResource("2_s3nlr"), ExtResource("3_u4e3i")])
 
 [node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1118639392]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
+offset_left = 7.0
+offset_top = -21.0
+offset_right = 1282.0
+offset_bottom = 692.0
+scroll_hint_mode = 3
 
 [node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=1889851981]
 layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=810329618]
+show_behind_parent = true
+layout_mode = 0
+offset_left = -1518.0
+offset_top = -967.0
+offset_right = 2978.0
+offset_bottom = 1944.0
+mouse_filter = 2
+color = Color(0.2231029, 0.2231029, 0.22310287, 1)
+
+[node name="spectrum" parent="." unique_id=2093873408 instance=ExtResource("6_rov8a")]
+show_behind_parent = true
+layout_mode = 1
+offset_left = 1283.0
+offset_top = 615.0
+offset_right = 2567.0
+offset_bottom = 1340.0
+scale = Vector2(-1, -1)
+
+[node name="divideEtImpera" type="TextureButton" parent="." unique_id=1505679219]
+layout_mode = 0
+offset_left = 268.4
+offset_top = 170.0
+offset_right = 568.4
+offset_bottom = 470.0
+scale = Vector2(0.8, 0.8)
+pivot_offset = Vector2(148, 150)
+texture_normal = ExtResource("4_u4e3i")
+
+[node name="shortestMashcore" type="TextureButton" parent="." unique_id=1409810110]
+layout_mode = 0
+offset_left = 700.4
+offset_top = 170.0
+offset_right = 1000.4
+offset_bottom = 470.0
+scale = Vector2(0.8, 0.8)
+pivot_offset = Vector2(148, 150)
+texture_normal = ExtResource("5_cbnkd")
+stretch_mode = 0
+
+[node name="sampleMusicPlayer" type="AudioStreamPlayer" parent="." unique_id=1215683649]
+
+[node name="playText" type="RichTextLabel" parent="." unique_id=106717068]
+layout_mode = 0
+offset_left = 407.0
+offset_top = 533.0
+offset_right = 890.0
+offset_bottom = 667.0
+theme_override_font_sizes/normal_font_size = 35
+text = "Click on a song cover to start playing!"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="playText2" type="RichTextLabel" parent="." unique_id=1632378849]
+layout_mode = 0
+offset_left = 359.0
+offset_top = 616.0
+offset_right = 917.0
+offset_bottom = 750.0
+theme_override_font_sizes/normal_font_size = 20
+text = "Keybinds are
+(D F J K)"
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="wipText" type="RichTextLabel" parent="." unique_id=1588862673]
+layout_mode = 0
+offset_left = 581.0
+offset_top = 432.0
+offset_right = 1139.0
+offset_bottom = 566.0
+theme_override_font_sizes/normal_font_size = 24
+text = "W.I.P
+unavailable sorry :("
+fit_content = true
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="mouse_entered" from="divideEtImpera" to="." method="_on_divide_et_impera_mouse_entered"]
+[connection signal="mouse_exited" from="divideEtImpera" to="." method="_on_divide_et_impera_mouse_exited"]
+[connection signal="pressed" from="divideEtImpera" to="." method="_on_divide_et_impera_pressed"]
+[connection signal="mouse_entered" from="shortestMashcore" to="." method="_on_shortest_mashcore_mouse_entered"]
+[connection signal="mouse_exited" from="shortestMashcore" to="." method="_on_shortest_mashcore_mouse_exited"]

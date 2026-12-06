@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://dbtc4lcn4g3rx" path="res://CrankItUpRobot.wav" id="2_vjb58"]
 [ext_resource type="AudioStream" uid="uid://dqjynknlob67u" path="res://menuMusic.wav" id="3_con2f"]
 [ext_resource type="PackedScene" uid="uid://be4kaaolm1som" path="res://scenes/audioSpectrum.tscn" id="5_4ytvr"]
+[ext_resource type="PackedScene" uid="uid://bla2p8ifqf45o" path="res://scenes/song_selector.tscn" id="6_g3eks"]
 
 [node name="menu" type="Node2D" unique_id=1235199017]
 script = ExtResource("1_yqeox")
@@ -25,32 +26,10 @@ offset_right = 1287.0
 offset_bottom = 738.0
 mouse_filter = 2
 
-[node name="volume" type="VSlider" parent="." unique_id=733137255]
-texture_filter = 2
-offset_left = 65.0
-offset_top = 50.0
-offset_right = 84.0
-offset_bottom = 281.5
-scale = Vector2(2.7, 2.7)
-max_value = 1.0
-step = 0.01
-script = ExtResource("2_mhnvy")
-
 [node name="crankItUp" type="AudioStreamPlayer" parent="." unique_id=2034355209]
 stream = ExtResource("2_vjb58")
 volume_db = 3.0
 bus = &"SFX"
-
-[node name="volumeText" type="RichTextLabel" parent="." unique_id=328096640]
-modulate = Color(1, 1, 1, 0)
-offset_left = 24.0
-offset_top = 106.0
-offset_right = 57.0
-offset_bottom = 599.0
-theme_override_font_sizes/normal_font_size = 40
-text = "Volume"
-horizontal_alignment = 1
-vertical_alignment = 1
 
 [node name="gameText" type="RichTextLabel" parent="." unique_id=50270065]
 anchors_preset = 5
@@ -80,3 +59,34 @@ autowrap_mode = 3
 [node name="music" type="AudioStreamPlayer" parent="." unique_id=461111345]
 stream = ExtResource("3_con2f")
 autoplay = true
+
+[node name="songSelector" parent="." unique_id=1951340866 instance=ExtResource("6_g3eks")]
+offset_top = -2253.0
+offset_bottom = -2253.0
+
+[node name="camera" type="Camera2D" parent="." unique_id=209067093]
+position = Vector2(640, 360)
+
+[node name="volume" type="VSlider" parent="camera" unique_id=733137255]
+texture_filter = 2
+offset_left = -575.0
+offset_top = -310.0
+offset_right = -556.0
+offset_bottom = -78.5
+scale = Vector2(2.7, 2.7)
+max_value = 1.0
+step = 0.01
+script = ExtResource("2_mhnvy")
+
+[node name="volumeText" type="RichTextLabel" parent="camera" unique_id=328096640]
+modulate = Color(1, 1, 1, 0)
+offset_left = -616.0
+offset_top = -254.0
+offset_right = -583.0
+offset_bottom = 238.99997
+theme_override_font_sizes/normal_font_size = 40
+text = "Volume"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="playButton" to="." method="_on_play_button_pressed"]

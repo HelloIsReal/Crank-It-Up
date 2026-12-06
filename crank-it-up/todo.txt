@@ -9,3 +9,8 @@ Then the game name pops out from top, play button from bottom. DONE ✅
 The volume slider stays on the left, maybe another slider on the right? DONE ✅ (sfx slider on right later?)
 Robotic voice that plays when slider pops out that says the name of the game. DONE ✅
 Maybe some falling little particles in the background (probably not, instead added an audio spectrum!)
+
+
+Settings button icon that is locked to the top right of song select menu (maybe lock to camera?)
+Camera tweens to settings area
+Settings (Scroll speed, Keybinds, Video on/off. Audio Spectrum on/off.)

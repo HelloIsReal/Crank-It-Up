@@ -31,9 +31,11 @@ var score := 0
 var lastJudgement="none"
 
 
-var chosenSong: AudioStream = Globals.chosenSong
+var chosenSongFile: AudioStream = Globals.chosenSongFile
+var chosenSongName = Globals.chosenSongName
 
 func _ready():
+	#$Conductor.stream = chosenSongFile
 	Globals.gameplayScrollSpeed=Globals.scrollSpeed	
 	#$spectrum.scale.y = -1
 	for i in cameraTween[0].size():
@@ -121,4 +123,4 @@ func _handle_lane_press(lane: int):
 			lastJudgement="great"
 			
 		lane_notes.pop_front()
-		
+	# add code here that deletes missed notes and gives score penalty

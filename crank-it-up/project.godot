@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Crank It Up"
-run/main_scene="uid://bwcquegqmnq3p"
+run/main_scene="uid://di80pnoxtkjhd"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
 
